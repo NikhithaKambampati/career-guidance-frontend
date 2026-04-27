@@ -11,8 +11,7 @@ function StudentDashboard() {
   const renderContent = () => {
     switch (active) {
 
-      case "Courses":
-        return <h2>📚 Available Courses (Coming Soon)</h2>;
+     
 
       case "Counsellors":
   return <CounsellorList user={user} />;
@@ -23,12 +22,6 @@ function StudentDashboard() {
 
       case "Chat":
         return <Chat />;
-
-      case "Saved":
-        return <h2>⭐ Saved Items</h2>;
-
-      case "Notifications":
-        return <h2>🔔 Notifications</h2>;
 
       case "Profile":
         return (
@@ -55,8 +48,8 @@ function StudentDashboard() {
   };
 
   const menu = [
-  "Home", "Courses", "Counsellors", "Appointments",
-  "Chat", "Saved", "Notifications", "Profile"
+  "Home", "Counsellors", "Appointments",
+  "Chat", "Profile"
 ];
 
   return (

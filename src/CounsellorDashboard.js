@@ -10,9 +10,6 @@ function CounsellorDashboard() {
   const renderContent = () => {
     switch (active) {
 
-      case "Students":
-        return <h2>👨‍🎓 Student Requests (Coming Soon)</h2>;
-
       case "Appointments":
         return <Appointments />;
         
@@ -41,7 +38,7 @@ function CounsellorDashboard() {
     }
   };
 
-  const menu = ["Home", "Students", "Appointments", "Chat", "Profile"];
+  const menu = ["Home", "Appointments", "Chat", "Profile"];
 
   return (
     <div style={styles.container}>
